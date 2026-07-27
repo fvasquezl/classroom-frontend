@@ -6,7 +6,7 @@ const options: CreateDataProviderOptions = {
     getList:{
         getEndpoint: ({ resource}) => resource,
 
-        buildQueryParams: async ({ resource, pagination, filters}) =>{
+        buildQueryParams: async ({ resource, pagination, filters, sorters}) =>{
             const page = pagination?.currentPage ?? 1;
             const pageSize = pagination?.pageSize ?? 10;
 
@@ -22,6 +22,12 @@ const options: CreateDataProviderOptions = {
 
                 }
             })
+
+            sorters?.forEach((sorter) => {
+                params.sortBy = sorter.field;
+                params.sortOrder = sorter.order;
+            })
+
             return params;
         },
 
