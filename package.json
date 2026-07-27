@@ -104,5 +104,18 @@
   },
   "refine": {
     "projectId": "Sb32bp-BFOFar-APgnbY"
-  }
+  },
+  "description": "<div align=\"center\" style=\"margin: 30px;\">     <a href=\"https://refine.dev\">     <img alt=\"refine logo\" src=\"https://refine.ams3.cdn.digitaloceanspaces.com/readme/refine-readme-banner.png\">     </a> </div> <br/>",
+  "main": "eslint.config.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fvasquezl/classroom-frontend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/fvasquezl/classroom-frontend/issues"
+  },
+  "homepage": "https://github.com/fvasquezl/classroom-frontend#readme"
 }
