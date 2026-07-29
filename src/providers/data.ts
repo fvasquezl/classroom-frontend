@@ -1,6 +1,6 @@
 import {createDataProvider, CreateDataProviderOptions} from "@refinedev/rest";
-import {BACKEND_BASE_URL} from "@/Constants";
-import {ListResponse} from "@/Types";
+import {BACKEND_BASE_URL} from "../constants";
+import {ListResponse} from "../types";
 
 if(!BACKEND_BASE_URL) throw new Error("BACKEND_BASE_URL is not configured. Please Set VITE_BACKEND_BASE_URL in yout .env File");
 const options: CreateDataProviderOptions = {
